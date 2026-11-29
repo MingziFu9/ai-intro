@@ -1,0 +1,53 @@
+# 课程思政 · 思维工具微课（与网页教材中嵌入的微课一一对应）
+# 生成课件时，本章有微课的，会在对应小节末尾自动加一页“思维工具微课”，也可在底稿里写 !ideology 编号 指定位置。
+# 微课重做或换链接时只改这里：video 是网页教材里的视频路径（相对 site_url），cover 是封面截图。
+- id: D1
+  title: 能聊天，就算有智能吗？
+  tool: 找反例
+  duration: '4:06'
+  summary: 一个简单的聊天程序也能让人倾诉心事，用反例追问“能聊天就是智能吗”。
+  chapter: 1
+  section: '1.1'
+  section_title: 什么是人工智能
+  video: assets/video/d1.mp4
+  cover: images/ideology/d1.jpg
+- id: D2
+  title: 没人教它歧视，它是从哪学来的？
+  tool: 三问来源
+  duration: '4:58'
+  summary: 没人教过的招聘 AI 却歧视女性，追问训练数据从哪来、由谁产生、缺了谁。
+  chapter: 3
+  section: '3.3'
+  section_title: 三类学习方式
+  video: assets/video/d2.mp4
+  cover: images/ideology/d2.jpg
+- id: D3
+  title: 律师交了一份 AI 写的文书
+  tool: AI 起草、我来验证
+  duration: '4:27'
+  summary: 律师把 AI 编造的判例交给法院，AI 起草的内容必须由人来核实。
+  chapter: 5
+  section: '5.7'
+  section_title: 大模型的局限与应对
+  video: assets/video/d3.mp4
+  cover: images/ideology/d3.jpg
+- id: D4
+  title: 熊猫加一点噪点，就成了长臂猿？
+  tool: 找反例（进阶）
+  duration: '4:33'
+  summary: 加一层人眼看不出的噪点，熊猫就被认成长臂猿，站在对手的位置找反例。
+  chapter: 6
+  section: '6.3'
+  section_title: 视觉的主要任务
+  video: assets/video/d4.mp4
+  cover: images/ideology/d4.jpg
+- id: D5
+  title: 信息茧房是算法织的，还是我们自己织的？
+  tool: 反思自己的思考
+  duration: '4:33'
+  summary: 刷到的全是同一种观点，信息茧房有算法的份，也有我们自己的选择。
+  chapter: 9
+  section: '9.3'
+  section_title: 人工智能伦理
+  video: assets/video/d5.mp4
+  cover: images/ideology/d5.jpg

@@ -21,6 +21,9 @@ labs_per_chapter: 2                   # 每章 2 个在线体验（不占实验�
 lab_section: 在线体验
 lab_word: 体验
 frontier_title: 身边的 AI
+slides:                               # 课件的课程特色（系列统一版式见 tools/make_slides.py）
+  family: 基础                        # 课程群：基础 / 系统 / 数据 / 模型 / 应用，决定主题色
+  case: 身边的 AI · 九个行业的真实变化   # 封面“贯穿案例”
 certificates: []
 
 # offline：本章建议的线下学时（教案按它分配线上 / 线下），全书合计 7
