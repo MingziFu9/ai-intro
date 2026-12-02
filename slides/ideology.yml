@@ -4,7 +4,7 @@
 - id: D1
   title: 能聊天，就算有智能吗？
   tool: 找反例
-  duration: '4:06'
+  duration: '2:29'
   summary: 一个简单的聊天程序也能让人倾诉心事，用反例追问“能聊天就是智能吗”。
   chapter: 1
   section: '1.1'
@@ -14,7 +14,7 @@
 - id: D2
   title: 没人教它歧视，它是从哪学来的？
   tool: 三问来源
-  duration: '4:58'
+  duration: '2:18'
   summary: 没人教过的招聘 AI 却歧视女性，追问训练数据从哪来、由谁产生、缺了谁。
   chapter: 3
   section: '3.3'
@@ -24,7 +24,7 @@
 - id: D3
   title: 律师交了一份 AI 写的文书
   tool: AI 起草、我来验证
-  duration: '4:27'
+  duration: '2:19'
   summary: 律师把 AI 编造的判例交给法院，AI 起草的内容必须由人来核实。
   chapter: 5
   section: '5.7'
@@ -34,7 +34,7 @@
 - id: D4
   title: 熊猫加一点噪点，就成了长臂猿？
   tool: 找反例（进阶）
-  duration: '4:33'
+  duration: '3:51'
   summary: 加一层人眼看不出的噪点，熊猫就被认成长臂猿，站在对手的位置找反例。
   chapter: 6
   section: '6.3'
@@ -44,7 +44,7 @@
 - id: D5
   title: 信息茧房是算法织的，还是我们自己织的？
   tool: 反思自己的思考
-  duration: '4:33'
+  duration: '2:19'
   summary: 刷到的全是同一种观点，信息茧房有算法的份，也有我们自己的选择。
   chapter: 9
   section: '9.3'
